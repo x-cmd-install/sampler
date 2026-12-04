@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: sampler
+  visiblename: sampler
+  version: 1.1.0
+  origversion: null
+  status: newest
+  summary: Tool for shell commands execution, visualization and alerting
 - repo: aur
   srcname: sampler
   binname: sampler
@@ -17,13 +24,6 @@
   origversion: null
   status: newest
   summary: Sampler is a tool for shell commands execution, visualization and alerting. Configured with a simple YAML file.
-- repo: homebrew
-  srcname: sampler
-  visiblename: sampler
-  version: 1.1.0
-  origversion: null
-  status: newest
-  summary: Tool for shell commands execution, visualization and alerting
 - repo: macports
   srcname: devel/sampler
   binname: sampler
@@ -83,6 +83,17 @@
   licenses:
     - GPL-3.0
 - repo: nix_stable_26_05
+  srcname: sampler
+  visiblename: sampler
+  version: 1.1.0
+  origversion: null
+  status: newest
+  summary: Tool for shell commands execution, visualization and alerting
+  maintainers:
+    - uv.nikita@gmail.com
+  licenses:
+    - GPL-3.0
+- repo: nix_stable_26_11
   srcname: sampler
   visiblename: sampler
   version: 1.1.0
